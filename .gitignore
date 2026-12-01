@@ -1,0 +1,7 @@
+# Local notes
+
+node_modules/
+*.tgz
+.DS_Store
+Thumbs.db
+skills/obs-recording-tuning/scripts/__pycache__/

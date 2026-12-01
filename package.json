@@ -1,0 +1,38 @@
+{
+  "name": "obs-recording-tuning",
+  "version": "1.0.0",
+  "description": "Pi skill for tuning OBS Studio recording settings on Windows: pick NVENC (AV1/HEVC/H.264) or x264 by workload, choose rate control, color format and presets, and diagnose soft UI text, oversized files or dropped frames.",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "skill",
+    "obs",
+    "obs-studio",
+    "nvenc",
+    "x264",
+    "recording",
+    "windows"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xxooxxooxx/obs-recording-tuning.git"
+  },
+  "homepage": "https://github.com/xxooxxooxx/obs-recording-tuning#readme",
+  "bugs": {
+    "url": "https://github.com/xxooxxooxx/obs-recording-tuning/issues"
+  },
+  "files": [
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "pi": {
+    "skills": [
+      "./skills"
+    ]
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
